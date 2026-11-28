@@ -132,7 +132,7 @@ import { CategoryInformationComponent } from '../../shared/components/category-i
 
           <!-- Subcategory Quick Filter Strip for Roastery & Nuts -->
           @if (activeCategorySlug() === 'roastery-nuts' && !searchQuery) {
-            <div class="subcategories-filter-strip" role="group" aria-label="أقسام المقلاة والمحمصات">
+            <div class="subcategories-filter-strip" role="group" aria-label="أقسام المحمصات">
               <button 
                 type="button" 
                 class="subcat-chip" 

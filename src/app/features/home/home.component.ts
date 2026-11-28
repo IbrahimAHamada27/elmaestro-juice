@@ -27,7 +27,7 @@ import { SeoService } from '../../core/services/seo.service';
               </h1>
 
               <p class="hero-subtext">
-                وجهتك المتكاملة داخل سنتر العبور بالحي الأول (بجوار مطعم أبو حلب). نجمع بين تشكيلة المحمصات والمكسرات المحمصة والنية بالكيلو، تسالي ومقليات المقلاة، أشهى أصناف آيس كريم رول المحضرة طازجة، والعصائر الطبيعية المعصورة فريش 100% يومياً مع خدمة التوصيل 24 ساعة.
+                وجهتك المتكاملة داخل سنتر العبور بالحي الأول (بجوار مطعم أبو حلب). نجمع بين تشكيلة المحمصات والمكسرات المحمصة والنية بالكيلو، تسالي ومقرمشات المحمصات، أشهى أصناف آيس كريم رول المحضرة طازجة، والعصائر الطبيعية المعصورة فريش 100% يومياً مع خدمة التوصيل 24 ساعة.
               </p>
 
               <div class="hero-action-buttons">
@@ -96,11 +96,11 @@ import { SeoService } from '../../core/services/seo.service';
           <!-- Pillar 2: Fried Snacks -->
           <article class="pillar-card">
             <div class="pillar-icon"><i class="fa-solid fa-bowl-food"></i></div>
-            <h2>مقلاة المايسترو</h2>
+            <h2>محمصات المايسترو</h2>
             <p>
               مقرمشات وتسالي طازجة تناسب كل التجمعات: مقرمشات أصابع نكهات، ذرة أسباني، مقرمشات كونو وبرتزل ورز، فول سوداني فلسطيني، مقرمشات صيني متبلة، وحمص مقرمش بنكهات متعددة بالكيلو.
             </p>
-            <a routerLink="/menu/roastery-nuts" class="pillar-link">تصفح قسم المقلاة والتسالي ←</a>
+            <a routerLink="/menu/roastery-nuts" class="pillar-link">تصفح قسم المحمصات والتسالي ←</a>
           </article>
 
           <!-- Pillar 3: Ice Cream Roll -->
@@ -140,7 +140,7 @@ import { SeoService } from '../../core/services/seo.service';
             <!-- 1. Roastery & Nuts -->
             <a routerLink="/menu/roastery-nuts" class="clean-category-card">
               <div class="clean-icon-wrap"><i class="fa-solid fa-seedling"></i></div>
-              <h3>المقلاة والمحمصات</h3>
+              <h3>المحمصات والمكسرات</h3>
               <p>لب، مكسرات فاخرة، مقرمشات وتسالي بالكيلو</p>
             </a>
 

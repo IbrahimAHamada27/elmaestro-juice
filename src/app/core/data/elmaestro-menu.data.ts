@@ -395,7 +395,7 @@ export const ELMAESTRO_CATEGORIES: ProductCategory[] = [
   {
     "id": "roastery-nuts",
     "slug": "roastery-nuts",
-    "nameAr": "المقلاة والمحمصات",
+    "nameAr": "المحمصات",
     "nameEn": "Roastery & Nuts",
     "descriptionAr": "أفخر أنواع اللب، المكسرات المحمصة والنية، التسالي والمقرمشات، الشوكولاتات والحلويات والفواكه المجففة بالكيلو",
     "icon": "fa-solid fa-seedling",
@@ -403,7 +403,7 @@ export const ELMAESTRO_CATEGORIES: ProductCategory[] = [
     "image": "/images/brand/elmaestro-logo-badge.png",
     "displayOrder": 24,
     "informationAr": [
-      "جميع أسعار المقلاة والمحمصات محددة بالجنيه المصري لكل كيلو جرام (ج.م / كجم).",
+      "جميع أسعار المحمصات محددة بالجنيه المصري لكل كيلو جرام (ج.م / كجم).",
       "تحميص يومي طازج بأعلى معايير الجودة والنظافة."
     ],
     "itemCount": 83
@@ -24311,9 +24311,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-super-baladi",
     "nameAr": "لب سوبر بلدي",
     "nameEn": "Leb Super Baladi",
-    "descriptionAr": "لب سوبر بلدي - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب سوبر بلدي - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 360,
     "sizes": [
       {
@@ -24334,13 +24334,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب سوبر بلدي",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب سوبر بلدي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24354,9 +24354,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-souri-abbad",
     "nameAr": "لب سوري (عباد)",
     "nameEn": "Leb Souri Abbad",
-    "descriptionAr": "لب سوري (عباد) - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب سوري (عباد) - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -24377,13 +24377,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب سوري (عباد)",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب سوري (عباد)"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24397,9 +24397,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-abyad-baladi",
     "nameAr": "لب أبيض بلدي",
     "nameEn": "Leb Abyad Baladi",
-    "descriptionAr": "لب أبيض بلدي - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب أبيض بلدي - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 420,
     "sizes": [
       {
@@ -24420,13 +24420,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب أبيض بلدي",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب أبيض بلدي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24440,9 +24440,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-khashab",
     "nameAr": "لب خشب",
     "nameEn": "Leb Khashab",
-    "descriptionAr": "لب خشب - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب خشب - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 380,
     "sizes": [
       {
@@ -24463,13 +24463,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب خشب",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب خشب"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24483,9 +24483,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-bateekh-baladi",
     "nameAr": "لب بطيخ بلدي",
     "nameEn": "Leb Bateekh Baladi",
-    "descriptionAr": "لب بطيخ بلدي - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب بطيخ بلدي - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 280,
     "sizes": [
       {
@@ -24506,13 +24506,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب بطيخ بلدي",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب بطيخ بلدي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24526,9 +24526,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-moqashar-flavor",
     "nameAr": "لب مقشر نكهات",
     "nameEn": "Leb Moqashar Flavor",
-    "descriptionAr": "لب مقشر نكهات - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب مقشر نكهات - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 240,
     "sizes": [
       {
@@ -24549,13 +24549,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب مقشر نكهات",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب مقشر نكهات"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24569,9 +24569,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "peanuts-in-shell",
     "nameAr": "سوداني بقشره",
     "nameEn": "Peanuts In Shell",
-    "descriptionAr": "سوداني بقشره - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "سوداني بقشره - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 180,
     "sizes": [
       {
@@ -24592,13 +24592,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "سوداني بقشره",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "سوداني بقشره"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24612,9 +24612,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "peanuts-smoked",
     "nameAr": "سوداني مدخن",
     "nameEn": "Peanuts Smoked",
-    "descriptionAr": "سوداني مدخن - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "سوداني مدخن - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 240,
     "sizes": [
       {
@@ -24635,13 +24635,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "سوداني مدخن",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "سوداني مدخن"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24655,9 +24655,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "peanuts-peeled",
     "nameAr": "سوداني مقشر",
     "nameEn": "Peanuts Peeled",
-    "descriptionAr": "سوداني مقشر - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "سوداني مقشر - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -24678,13 +24678,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "سوداني مقشر",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "سوداني مقشر"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24698,9 +24698,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-aswad-afghani",
     "nameAr": "لب أسود أفغاني",
     "nameEn": "Leb Aswad Afghani",
-    "descriptionAr": "لب أسود أفغاني - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب أسود أفغاني - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 280,
     "sizes": [
       {
@@ -24721,13 +24721,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب أسود أفغاني",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب أسود أفغاني"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24741,9 +24741,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-abyad-areed",
     "nameAr": "لب أبيض قشر عريض",
     "nameEn": "Leb Abyad Areed",
-    "descriptionAr": "لب أبيض قشر عريض - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب أبيض قشر عريض - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 420,
     "sizes": [
       {
@@ -24764,13 +24764,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب أبيض قشر عريض",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب أبيض قشر عريض"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24784,9 +24784,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-super-tawabel",
     "nameAr": "لب سوبر توابل",
     "nameEn": "Leb Super Tawabel",
-    "descriptionAr": "لب سوبر توابل - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب سوبر توابل - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 360,
     "sizes": [
       {
@@ -24807,13 +24807,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب سوبر توابل",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب سوبر توابل"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24827,9 +24827,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-souri-smoked",
     "nameAr": "لب سوري مدخن",
     "nameEn": "Leb Souri Smoked",
-    "descriptionAr": "لب سوري مدخن - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب سوري مدخن - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -24850,13 +24850,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب سوري مدخن",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب سوري مدخن"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",
@@ -24869,9 +24869,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "leb-qateen",
     "nameAr": "لب قطين",
     "nameEn": "Leb Qateen",
-    "descriptionAr": "لب قطين - قسم اللب والسوداني بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لب قطين - قسم اللب والسوداني بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 480,
     "sizes": [
       {
@@ -24892,13 +24892,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لب قطين",
       "اللب والسوداني",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لب قطين"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24912,9 +24912,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "cashew-180",
     "nameAr": "كاجو (180)",
     "nameEn": "Cashew 180",
-    "descriptionAr": "كاجو (180) - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "كاجو (180) - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 1200,
     "sizes": [
       {
@@ -24935,13 +24935,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "كاجو (180)",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "كاجو (180)"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -24955,9 +24955,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "cashew-180-variant",
     "nameAr": "كاجو (180) - صنف آخر",
     "nameEn": "Cashew 180 Variant",
-    "descriptionAr": "كاجو (180) - صنف آخر - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "كاجو (180) - صنف آخر - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -24978,13 +24978,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "كاجو (180) - صنف آخر",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "كاجو (180) - صنف آخر"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",
@@ -24997,9 +24997,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "almonds-roasted",
     "nameAr": "لوز محمص",
     "nameEn": "Almonds Roasted",
-    "descriptionAr": "لوز محمص - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لوز محمص - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 800,
     "sizes": [
       {
@@ -25020,13 +25020,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لوز محمص",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لوز محمص"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25040,9 +25040,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "almonds-smoked",
     "nameAr": "لوز مدخن",
     "nameEn": "Almonds Smoked",
-    "descriptionAr": "لوز مدخن - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لوز مدخن - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 800,
     "sizes": [
       {
@@ -25063,13 +25063,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لوز مدخن",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لوز مدخن"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25083,9 +25083,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "almonds-raw",
     "nameAr": "لوز ني",
     "nameEn": "Almonds Raw",
-    "descriptionAr": "لوز ني - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لوز ني - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -25106,13 +25106,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لوز ني",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لوز ني"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",
@@ -25125,9 +25125,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "hazelnuts-roasted",
     "nameAr": "بندق محمص",
     "nameEn": "Hazelnuts Roasted",
-    "descriptionAr": "بندق محمص - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "بندق محمص - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 1150,
     "sizes": [
       {
@@ -25148,13 +25148,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "بندق محمص",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "بندق محمص"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25168,9 +25168,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "hazelnuts-raw",
     "nameAr": "بندق ني",
     "nameEn": "Hazelnuts Raw",
-    "descriptionAr": "بندق ني - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "بندق ني - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 1150,
     "sizes": [
       {
@@ -25191,13 +25191,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "بندق ني",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "بندق ني"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25211,9 +25211,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "walnuts-peeled",
     "nameAr": "عين جمل مقشر",
     "nameEn": "Walnuts Peeled",
-    "descriptionAr": "عين جمل مقشر - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "عين جمل مقشر - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 750,
     "sizes": [
       {
@@ -25234,13 +25234,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "عين جمل مقشر",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "عين جمل مقشر"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25254,9 +25254,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "pistachio-american-shell",
     "nameAr": "فستق أمريكي بقشره",
     "nameEn": "Pistachio American Shell",
-    "descriptionAr": "فستق أمريكي بقشره - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "فستق أمريكي بقشره - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 1300,
     "sizes": [
       {
@@ -25277,13 +25277,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "فستق أمريكي بقشره",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "فستق أمريكي بقشره"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25297,9 +25297,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "pecan-roasted",
     "nameAr": "بيكان محمص",
     "nameEn": "Pecan Roasted",
-    "descriptionAr": "بيكان محمص - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "بيكان محمص - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 1800,
     "sizes": [
       {
@@ -25320,13 +25320,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "بيكان محمص",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "بيكان محمص"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25340,9 +25340,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "macadamia",
     "nameAr": "مكاديميا",
     "nameEn": "Macadamia",
-    "descriptionAr": "مكاديميا - قسم المكسرات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مكاديميا - قسم المكسرات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 1100,
     "sizes": [
       {
@@ -25363,13 +25363,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مكاديميا",
       "المكسرات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مكاديميا"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25383,9 +25383,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "snacks-sticks-flavors",
     "nameAr": "مقرمشات أصابع نكهات",
     "nameEn": "Snacks Sticks Flavors",
-    "descriptionAr": "مقرمشات أصابع نكهات - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مقرمشات أصابع نكهات - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 160,
     "sizes": [
       {
@@ -25406,13 +25406,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مقرمشات أصابع نكهات",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مقرمشات أصابع نكهات"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25426,9 +25426,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "peanuts-palestinian",
     "nameAr": "فول سوداني فلسطيني",
     "nameEn": "Peanuts Palestinian",
-    "descriptionAr": "فول سوداني فلسطيني - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "فول سوداني فلسطيني - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 200,
     "sizes": [
       {
@@ -25449,13 +25449,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "فول سوداني فلسطيني",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "فول سوداني فلسطيني"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25469,9 +25469,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "snacks-chinese-seasoned",
     "nameAr": "مقرمشات صيني متبلة",
     "nameEn": "Snacks Chinese Seasoned",
-    "descriptionAr": "مقرمشات صيني متبلة - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مقرمشات صيني متبلة - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 400,
     "sizes": [
       {
@@ -25492,13 +25492,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مقرمشات صيني متبلة",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مقرمشات صيني متبلة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25512,9 +25512,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "chickpeas-regular",
     "nameAr": "حمص عادي",
     "nameEn": "Chickpeas Regular",
-    "descriptionAr": "حمص عادي - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "حمص عادي - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 160,
     "sizes": [
       {
@@ -25535,13 +25535,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "حمص عادي",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "حمص عادي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25555,9 +25555,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "corn-spanish-flavors",
     "nameAr": "ذرة نكهات أسباني",
     "nameEn": "Corn Spanish Flavors",
-    "descriptionAr": "ذرة نكهات أسباني - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "ذرة نكهات أسباني - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -25578,13 +25578,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "ذرة نكهات أسباني",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "ذرة نكهات أسباني"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25598,9 +25598,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "snacks-rosana",
     "nameAr": "مقرمشات روزانا",
     "nameEn": "Snacks Rosana",
-    "descriptionAr": "مقرمشات روزانا - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مقرمشات روزانا - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 140,
     "sizes": [
       {
@@ -25621,13 +25621,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مقرمشات روزانا",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مقرمشات روزانا"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25641,9 +25641,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "snacks-cono-flavors",
     "nameAr": "مقرمشات كونو نكهات",
     "nameEn": "Snacks Cono Flavors",
-    "descriptionAr": "مقرمشات كونو نكهات - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مقرمشات كونو نكهات - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 140,
     "sizes": [
       {
@@ -25664,13 +25664,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مقرمشات كونو نكهات",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مقرمشات كونو نكهات"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25684,9 +25684,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "snacks-pretzel-flavors",
     "nameAr": "مقرمشات برتزل نكهات",
     "nameEn": "Snacks Pretzel Flavors",
-    "descriptionAr": "مقرمشات برتزل نكهات - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مقرمشات برتزل نكهات - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 160,
     "sizes": [
       {
@@ -25707,13 +25707,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مقرمشات برتزل نكهات",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مقرمشات برتزل نكهات"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25727,9 +25727,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "jelly-spanish-damel",
     "nameAr": "جيلي إسباني دامل",
     "nameEn": "Jelly Spanish Damel",
-    "descriptionAr": "جيلي إسباني دامل - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "جيلي إسباني دامل - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 350,
     "sizes": [
       {
@@ -25750,13 +25750,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "جيلي إسباني دامل",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "جيلي إسباني دامل"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25770,9 +25770,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "snacks-rice-crackers",
     "nameAr": "مقرمشات رز",
     "nameEn": "Snacks Rice Crackers",
-    "descriptionAr": "مقرمشات رز - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مقرمشات رز - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 400,
     "sizes": [
       {
@@ -25793,13 +25793,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مقرمشات رز",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مقرمشات رز"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25813,9 +25813,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "sticks-resos",
     "nameAr": "عيدان ريسوس",
     "nameEn": "Sticks Resos",
-    "descriptionAr": "عيدان ريسوس - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "عيدان ريسوس - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 400,
     "sizes": [
       {
@@ -25836,13 +25836,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "عيدان ريسوس",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "عيدان ريسوس"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25856,9 +25856,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "chickpeas-imported",
     "nameAr": "حمص مستورد",
     "nameEn": "Chickpeas Imported",
-    "descriptionAr": "حمص مستورد - قسم التسالي والمقرمشات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "حمص مستورد - قسم التسالي والمقرمشات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 320,
     "sizes": [
       {
@@ -25879,13 +25879,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "حمص مستورد",
       "التسالي والمقرمشات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "حمص مستورد"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25899,9 +25899,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-strawberry",
     "nameAr": "شوكولاتة على حليب فراولة",
     "nameEn": "Choco Milk Strawberry",
-    "descriptionAr": "شوكولاتة على حليب فراولة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب فراولة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -25922,13 +25922,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب فراولة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب فراولة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25942,9 +25942,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-kunafa-kinder",
     "nameAr": "شوكولاتة على حليب كنافة كيندر",
     "nameEn": "Choco Milk Kunafa Kinder",
-    "descriptionAr": "شوكولاتة على حليب كنافة كيندر - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب كنافة كيندر - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -25965,13 +25965,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب كنافة كيندر",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب كنافة كيندر"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -25985,9 +25985,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-dark",
     "nameAr": "شوكولاتة على دارك",
     "nameEn": "Choco Dark",
-    "descriptionAr": "شوكولاتة على دارك - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على دارك - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26008,13 +26008,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على دارك",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على دارك"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26028,9 +26028,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-plain",
     "nameAr": "شوكولاتة على حليب سادة",
     "nameEn": "Choco Milk Plain",
-    "descriptionAr": "شوكولاتة على حليب سادة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب سادة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 330,
     "sizes": [
       {
@@ -26051,13 +26051,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب سادة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب سادة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26071,9 +26071,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-kunafa-pistachio",
     "nameAr": "شوكولاتة على كنافة فستق",
     "nameEn": "Choco Kunafa Pistachio",
-    "descriptionAr": "شوكولاتة على كنافة فستق - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على كنافة فستق - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26094,13 +26094,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على كنافة فستق",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على كنافة فستق"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26114,9 +26114,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-ajwa",
     "nameAr": "شوكولاتة على حليب عجوة",
     "nameEn": "Choco Milk Ajwa",
-    "descriptionAr": "شوكولاتة على حليب عجوة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب عجوة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26137,13 +26137,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب عجوة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب عجوة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26157,9 +26157,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-berries-pomegranate",
     "nameAr": "شوكولاتة على حليب توت ورمان",
     "nameEn": "Choco Milk Berries Pomegranate",
-    "descriptionAr": "شوكولاتة على حليب توت ورمان - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب توت ورمان - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26180,13 +26180,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب توت ورمان",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب توت ورمان"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26200,9 +26200,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-kunafa-raffaello",
     "nameAr": "شوكولاتة على كنافة رافيلو",
     "nameEn": "Choco Kunafa Raffaello",
-    "descriptionAr": "شوكولاتة على كنافة رافيلو - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على كنافة رافيلو - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26223,13 +26223,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على كنافة رافيلو",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على كنافة رافيلو"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26243,9 +26243,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "ebon-weight",
     "nameAr": "أيبون وزن",
     "nameEn": "Ebon Weight",
-    "descriptionAr": "أيبون وزن - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "أيبون وزن - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 250,
     "sizes": [
       {
@@ -26266,13 +26266,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "أيبون وزن",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "أيبون وزن"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26286,9 +26286,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "truffle-weight",
     "nameAr": "ترافل وزن",
     "nameEn": "Truffle Weight",
-    "descriptionAr": "ترافل وزن - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "ترافل وزن - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 280,
     "sizes": [
       {
@@ -26309,13 +26309,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "ترافل وزن",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "ترافل وزن"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26329,9 +26329,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "halawa-qirra-caramel",
     "nameAr": "حلاوة قرة بالكراميل",
     "nameEn": "Halawa Qirra Caramel",
-    "descriptionAr": "حلاوة قرة بالكراميل - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "حلاوة قرة بالكراميل - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 350,
     "sizes": [
       {
@@ -26352,13 +26352,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "حلاوة قرة بالكراميل",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "حلاوة قرة بالكراميل"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26372,9 +26372,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "cardon-double-toast",
     "nameAr": "كاردن دبل توست",
     "nameEn": "Cardon Double Toast",
-    "descriptionAr": "كاردن دبل توست - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "كاردن دبل توست - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -26395,13 +26395,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "كاردن دبل توست",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "كاردن دبل توست"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",
@@ -26414,9 +26414,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "mega-oreo",
     "nameAr": "ميجا أوريو",
     "nameEn": "Mega Oreo",
-    "descriptionAr": "ميجا أوريو - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "ميجا أوريو - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 280,
     "sizes": [
       {
@@ -26437,13 +26437,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "ميجا أوريو",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "ميجا أوريو"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26457,9 +26457,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "mega-sable",
     "nameAr": "ميجا سابلي",
     "nameEn": "Mega Sable",
-    "descriptionAr": "ميجا سابلي - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "ميجا سابلي - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 280,
     "sizes": [
       {
@@ -26480,13 +26480,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "ميجا سابلي",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "ميجا سابلي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26500,9 +26500,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-cashew",
     "nameAr": "شوكولاتة على حليب كاجو",
     "nameEn": "Choco Milk Cashew",
-    "descriptionAr": "شوكولاتة على حليب كاجو - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب كاجو - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26523,13 +26523,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب كاجو",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب كاجو"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26543,9 +26543,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "choco-milk-almond",
     "nameAr": "شوكولاتة على حليب لوز",
     "nameEn": "Choco Milk Almond",
-    "descriptionAr": "شوكولاتة على حليب لوز - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة على حليب لوز - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 430,
     "sizes": [
       {
@@ -26566,13 +26566,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة على حليب لوز",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة على حليب لوز"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26586,9 +26586,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "paola-biscuit-choco-jai",
     "nameAr": "باولا بسكويت شوكولاتة جاي",
     "nameEn": "Paola Biscuit Choco Jai",
-    "descriptionAr": "باولا بسكويت شوكولاتة جاي - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "باولا بسكويت شوكولاتة جاي - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -26609,13 +26609,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "باولا بسكويت شوكولاتة جاي",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "باولا بسكويت شوكولاتة جاي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26629,9 +26629,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "paola-biscuit-strawberry-jai",
     "nameAr": "باولا بسكويت فراولة جاي",
     "nameEn": "Paola Biscuit Strawberry Jai",
-    "descriptionAr": "باولا بسكويت فراولة جاي - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "باولا بسكويت فراولة جاي - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -26652,13 +26652,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "باولا بسكويت فراولة جاي",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "باولا بسكويت فراولة جاي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26672,9 +26672,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "paola-biscuit-vanilla-jai",
     "nameAr": "باولا بسكويت فانيليا جاي",
     "nameEn": "Paola Biscuit Vanilla Jai",
-    "descriptionAr": "باولا بسكويت فانيليا جاي - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "باولا بسكويت فانيليا جاي - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -26695,13 +26695,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "باولا بسكويت فانيليا جاي",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "باولا بسكويت فانيليا جاي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26715,9 +26715,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "paola-jai-marshmallow",
     "nameAr": "باولا جاي مارشميلو فانيليا وفراولة",
     "nameEn": "Paola Jai Marshmallow",
-    "descriptionAr": "باولا جاي مارشميلو فانيليا وفراولة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "باولا جاي مارشميلو فانيليا وفراولة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 260,
     "sizes": [
       {
@@ -26738,13 +26738,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "باولا جاي مارشميلو فانيليا وفراولة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "باولا جاي مارشميلو فانيليا وفراولة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26758,9 +26758,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "larche-maamoul-covered",
     "nameAr": "لارش معمول مغطي",
     "nameEn": "Larche Maamoul Covered",
-    "descriptionAr": "لارش معمول مغطي - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "لارش معمول مغطي - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 250,
     "sizes": [
       {
@@ -26781,13 +26781,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "لارش معمول مغطي",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "لارش معمول مغطي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26801,9 +26801,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "peanuts-chocolate-coated",
     "nameAr": "فول سوداني شوكولاتة",
     "nameEn": "Peanuts Chocolate Coated",
-    "descriptionAr": "فول سوداني شوكولاتة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "فول سوداني شوكولاتة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -26824,13 +26824,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "فول سوداني شوكولاتة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "فول سوداني شوكولاتة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",
@@ -26843,9 +26843,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "stone-chocolate",
     "nameAr": "شوكولاتة حجر",
     "nameEn": "Stone Chocolate",
-    "descriptionAr": "شوكولاتة حجر - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكولاتة حجر - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 220,
     "sizes": [
       {
@@ -26866,13 +26866,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكولاتة حجر",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكولاتة حجر"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26886,9 +26886,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "chocon-lotus",
     "nameAr": "شوكون اللوتس",
     "nameEn": "Chocon Lotus",
-    "descriptionAr": "شوكون اللوتس - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "شوكون اللوتس - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 160,
     "sizes": [
       {
@@ -26909,13 +26909,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "شوكون اللوتس",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "شوكون اللوتس"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26929,9 +26929,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "cono-chocolate",
     "nameAr": "كونو شوكولاتة",
     "nameEn": "Cono Chocolate",
-    "descriptionAr": "كونو شوكولاتة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "كونو شوكولاتة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 160,
     "sizes": [
       {
@@ -26952,13 +26952,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "كونو شوكولاتة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "كونو شوكولاتة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -26972,9 +26972,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "roshen-milk-slash",
     "nameAr": "روشين ميلك سلاش",
     "nameEn": "Roshen Milk Slash",
-    "descriptionAr": "روشين ميلك سلاش - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "روشين ميلك سلاش - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -26995,13 +26995,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "روشين ميلك سلاش",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "روشين ميلك سلاش"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",
@@ -27014,9 +27014,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "walker-toffee-mastic",
     "nameAr": "واكر توف مستكة",
     "nameEn": "Walker Toffee Mastic",
-    "descriptionAr": "واكر توف مستكة - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "واكر توف مستكة - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 400,
     "sizes": [
       {
@@ -27037,13 +27037,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "واكر توف مستكة",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "واكر توف مستكة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27057,9 +27057,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "magical-marshmallow",
     "nameAr": "ماجكال مارشميلو",
     "nameEn": "Magical Marshmallow",
-    "descriptionAr": "ماجكال مارشميلو - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "ماجكال مارشميلو - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 400,
     "sizes": [
       {
@@ -27080,13 +27080,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "ماجكال مارشميلو",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "ماجكال مارشميلو"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27100,9 +27100,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dulce-plus-resos",
     "nameAr": "دولسي بلس ريسوس طلق محشي",
     "nameEn": "Dulce Plus Resos",
-    "descriptionAr": "دولسي بلس ريسوس طلق محشي - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "دولسي بلس ريسوس طلق محشي - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 350,
     "sizes": [
       {
@@ -27123,13 +27123,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "دولسي بلس ريسوس طلق محشي",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "دولسي بلس ريسوس طلق محشي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27143,9 +27143,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "jelly-sour-flavors",
     "nameAr": "جيلي ساور نكهات",
     "nameEn": "Jelly Sour Flavors",
-    "descriptionAr": "جيلي ساور نكهات - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "جيلي ساور نكهات - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 350,
     "sizes": [
       {
@@ -27166,13 +27166,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "جيلي ساور نكهات",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "جيلي ساور نكهات"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27186,9 +27186,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "gaufrette-covertina",
     "nameAr": "جوفرت كوفرتينا",
     "nameEn": "Gaufrette Covertina",
-    "descriptionAr": "جوفرت كوفرتينا - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "جوفرت كوفرتينا - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 280,
     "sizes": [
       {
@@ -27209,13 +27209,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "جوفرت كوفرتينا",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "جوفرت كوفرتينا"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27229,9 +27229,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "nougat-weight",
     "nameAr": "نوجا",
     "nameEn": "Nougat Weight",
-    "descriptionAr": "نوجا - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "نوجا - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 155,
     "sizes": [
       {
@@ -27252,13 +27252,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "نوجا",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "نوجا"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27272,9 +27272,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "haram-sweets",
     "nameAr": "هرم",
     "nameEn": "Haram Sweets",
-    "descriptionAr": "هرم - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "هرم - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 135,
     "sizes": [
       {
@@ -27295,13 +27295,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "هرم",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "هرم"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27315,9 +27315,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "basoni-sweets",
     "nameAr": "بصوني",
     "nameEn": "Basoni Sweets",
-    "descriptionAr": "بصوني - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "بصوني - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 135,
     "sizes": [
       {
@@ -27338,13 +27338,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "بصوني",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "بصوني"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27358,9 +27358,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "foulya-sweets",
     "nameAr": "فولية",
     "nameEn": "Foulya Sweets",
-    "descriptionAr": "فولية - قسم الشوكولاتة والحلويات بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "فولية - قسم الشوكولاتة والحلويات بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 135,
     "sizes": [
       {
@@ -27381,13 +27381,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "فولية",
       "الشوكولاتة والحلويات",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "فولية"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27401,9 +27401,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-fruits-mix",
     "nameAr": "فواكه مجففة مشكلة",
     "nameEn": "Dried Fruits Mix",
-    "descriptionAr": "فواكه مجففة مشكلة - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "فواكه مجففة مشكلة - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27424,13 +27424,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "فواكه مجففة مشكلة",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "فواكه مجففة مشكلة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27444,9 +27444,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "candy-meter-fruits",
     "nameAr": "كاندي ميتر فواكه",
     "nameEn": "Candy Meter Fruits",
-    "descriptionAr": "كاندي ميتر فواكه - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "كاندي ميتر فواكه - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27467,13 +27467,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "كاندي ميتر فواكه",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "كاندي ميتر فواكه"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27487,9 +27487,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-strawberry",
     "nameAr": "فراولة مجففة",
     "nameEn": "Dried Strawberry",
-    "descriptionAr": "فراولة مجففة - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "فراولة مجففة - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27510,13 +27510,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "فراولة مجففة",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "فراولة مجففة"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27530,9 +27530,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-kiwi",
     "nameAr": "كيوي مجفف",
     "nameEn": "Dried Kiwi",
-    "descriptionAr": "كيوي مجفف - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "كيوي مجفف - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27553,13 +27553,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "كيوي مجفف",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "كيوي مجفف"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27573,9 +27573,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-banana",
     "nameAr": "موز مجفف",
     "nameEn": "Dried Banana",
-    "descriptionAr": "موز مجفف - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "موز مجفف - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27596,13 +27596,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "موز مجفف",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "موز مجفف"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27616,9 +27616,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-pineapple",
     "nameAr": "أناناس مجفف",
     "nameEn": "Dried Pineapple",
-    "descriptionAr": "أناناس مجفف - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "أناناس مجفف - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27639,13 +27639,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "أناناس مجفف",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "أناناس مجفف"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27659,9 +27659,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-apple",
     "nameAr": "تفاح مجفف",
     "nameEn": "Dried Apple",
-    "descriptionAr": "تفاح مجفف - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "تفاح مجفف - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27682,13 +27682,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "تفاح مجفف",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "تفاح مجفف"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27702,9 +27702,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "dried-mango",
     "nameAr": "مانجو مجفف",
     "nameEn": "Dried Mango",
-    "descriptionAr": "مانجو مجفف - قسم الفواكه المجففة بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "مانجو مجفف - قسم الفواكه المجففة بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 2600,
     "sizes": [
       {
@@ -27725,13 +27725,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "مانجو مجفف",
       "الفواكه المجففة",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "مانجو مجفف"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27745,9 +27745,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "carob-pods-qursi",
     "nameAr": "خروب قرون قرصي",
     "nameEn": "Carob Pods Qursi",
-    "descriptionAr": "خروب قرون قرصي - قسم أصناف إضافية بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "خروب قرون قرصي - قسم أصناف إضافية بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 350,
     "sizes": [
       {
@@ -27768,13 +27768,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "خروب قرون قرصي",
       "أصناف إضافية",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "خروب قرون قرصي"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27788,9 +27788,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "sola-beans",
     "nameAr": "صولا",
     "nameEn": "Sola Beans",
-    "descriptionAr": "صولا - قسم أصناف إضافية بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "صولا - قسم أصناف إضافية بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 190,
     "sizes": [
       {
@@ -27811,13 +27811,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "صولا",
       "أصناف إضافية",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "صولا"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "available",
     "pricingType": "weight_based",
@@ -27831,9 +27831,9 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "slug": "box-letters-sweets",
     "nameAr": "علبة حروف",
     "nameEn": "Box Letters Sweets",
-    "descriptionAr": "علبة حروف - قسم أصناف إضافية بمحمصات ومقلاة المايسترو (السعر للكيلو)",
+    "descriptionAr": "علبة حروف - قسم أصناف إضافية بمحمصات ومحمصات المايسترو (السعر للكيلو)",
     "categorySlug": "roastery-nuts",
-    "categoryNameAr": "المقلاة والمحمصات",
+    "categoryNameAr": "المحمصات",
     "basePrice": 0,
     "sizes": [
       {
@@ -27854,13 +27854,13 @@ export const ELMAESTRO_PRODUCTS: Product[] = [
     "tags": [
       "علبة حروف",
       "أصناف إضافية",
-      "المقلاة والمحمصات",
+      "المحمصات",
       "المايسترو"
     ],
     "ingredientsAr": [
       "علبة حروف"
     ],
-    "verifiedFromAsset": "المايسترو قائمة المقلاة والمحمصات المعتمدة",
+    "verifiedFromAsset": "المايسترو قائمة المحمصات المعتمدة",
     "extractionStatus": "verified",
     "availability": "unavailable",
     "pricingType": "weight_based",

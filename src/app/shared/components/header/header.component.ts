@@ -96,10 +96,10 @@ import { ConfigService } from '../../../core/services/config.service';
               <span>القهوة والمحمصات</span>
             </a>
 
-            <!-- 5. المقلاة والمحمصات -->
+            <!-- 5. المحمصات -->
             <a routerLink="/menu/roastery-nuts" (click)="closeMenu()" routerLinkActive="active" class="drawer-link">
               <i class="fa-solid fa-seedling"></i>
-              <span>المقلاة والمحمصات</span>
+              <span>المحمصات</span>
             </a>
 
             <!-- 6. آيس كريم رول -->

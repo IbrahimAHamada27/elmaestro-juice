@@ -90,10 +90,10 @@ import { ConfigService } from '../../../core/services/config.service';
               <span>الأكثر طلباً</span>
             </a>
 
-            <!-- 4. القهوة والمحمصات -->
-            <a routerLink="/menu/coffee" (click)="closeMenu()" routerLinkActive="active" class="drawer-link">
-              <i class="fa-solid fa-mug-hot"></i>
-              <span>القهوة والمحمصات</span>
+            <!-- 4. العصائر -->
+            <a routerLink="/menu/fresh-juices" (click)="closeMenu()" routerLinkActive="active" class="drawer-link">
+              <i class="fa-solid fa-glass-water"></i>
+              <span>العصائر</span>
             </a>
 
             <!-- 5. المحمصات -->
